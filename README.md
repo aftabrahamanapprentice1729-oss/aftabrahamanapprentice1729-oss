@@ -1,4 +1,5 @@
-
+## Mir Aftab Rahaman
+# Hi. I am a Student at IIT Gandhinagar pursuing B.Tech in Artificial Intelligence
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jackwardveninenuker) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aftabrahamanapprentice1729@gmail.com) 
 
